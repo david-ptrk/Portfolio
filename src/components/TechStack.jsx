@@ -15,6 +15,12 @@ const technologies = [
     { name: 'Linux', icon: 'devicon-linux-plain' },
     { name: 'VS Code', icon: 'devicon-vscode-plain colored' },
     { name: 'MySQL', icon: 'devicon-mysql-plain colored' },
+    { name: 'Vercel', icon: 'devicon-vercel-plain colored' },
+    { name: 'Railway', icon: 'devicon-railway-plain colored' },
+    { name: 'PostgreSQL', icon: 'devicon-postgresql-plain colored' },
+    { name: 'Tailwind CSS', icon: 'devicon-tailwindcss-original colored' },
+    { name: 'Vite', icon: 'devicon-vitejs-plain colored' },
+    { name: 'AWS S3', icon: 'devicon-amazonwebservices-plain-wordmark colored' },
 ];
 
 function TechStack() {

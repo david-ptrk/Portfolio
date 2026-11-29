@@ -10,15 +10,15 @@ const projects = [
         liveUrl: "https://pulse-language.vercel.app",
         git: "https://github.com/david-ptrk/Pulse",
     },
-    // {
-    //     number: "02",
-    //     title: "Project Two",
-    //     category: "Web Development",
-    //     description: "A web application built to solve a practical problem through a clean and functional interface.",
-    //     technologies: ["React", "CSS", "JavaScript"],
-    //     liveUrl: "",
-    //     git: "",
-    // },
+    {
+        number: "02",
+        title: "Atlas",
+        category: "Web Development",
+        description: "Atlas is a research workspace where you upload PDFs, organize them into workspaces, search across them, take notes, and chat with your documents to get answers with citations.",
+        technologies: ["React", "Tailwind CSS", "Django", "PostgreSQL", "Groq API"],
+        liveUrl: "https://atlas-workspace-ai.vercel.app/",
+        git: "https://github.com/david-ptrk/Atlas",
+    },
 ];
 
 function Projects() {
